@@ -66,4 +66,17 @@ export function applyCoc2BaseOverrides() {
     CONFIG.COC2BASE.secondScale.states[id].name = `CTHBASE.consciousness.status.${key}`
     CONFIG.COC2BASE.secondScale.states[id].description = `CTHBASE.consciousness.status.${key}Description`
   }
+
+  // Défenses : coc2-base masque résistances, immunités et vulnérabilités, absentes du livre COC2. Le Livre de
+  // l'Archiviste en donne aux créatures du Mythe (oiseau shantak immunisé au froid, poltergeist immunisé aux DM
+  // physiques, émanation vampirique qui subit le double de DM du feu et de l'acide) : on rétablit immunités et
+  // vulnérabilités. Aucune résistance (÷2) dans les livres CTH : elles restent masquées. Lu au rendu des fiches.
+  if (CONFIG.COC2BASE.hiddenDamageTraitModes) {
+    delete CONFIG.COC2BASE.hiddenDamageTraitModes.immunities
+    delete CONFIG.COC2BASE.hiddenDamageTraitModes.vulnerabilities
+  }
+
+  // Portées : le Livre du Témoin chiffre la portée des armes en mètres (portée pratique, dont on déduit courte,
+  // longue et très longue portée), là où COC2 la classe (Courte, Moyenne…). On garde le champ numérique de co2.
+  CONFIG.COC2BASE.rangeCategories = null
 }

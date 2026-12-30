@@ -1,3 +1,7 @@
+# 1.0.0
+- Défenses : les immunités et vulnérabilités des créatures du Mythe (Livre de l'Archiviste) restent disponibles sur les fiches, que COC2 masque ; les résistances (÷2), absentes des livres CTH, restent masquées
+- Portée des armes : le champ en mètres est conservé, comme dans le Livre du Témoin, au lieu des portées relatives de COC2
+
 # 0.9.1
 - Installation : le module COC2 requis s'installe automatiquement avec Cthulhu Origines, depuis l'URL de son manifeste.
 
