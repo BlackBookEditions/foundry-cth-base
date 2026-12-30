@@ -7,12 +7,13 @@
   "compatibility": { "minimum": "14", "maximum": "14", "verified": "14" },
   "relationships": {
     "systems": [
-      { "id": "co2", "type": "system", "compatibility": { "verified": "2.3.0" } }
+      { "id": "co2", "type": "system", "compatibility": { "minimum": "3.0.0", "verified": "3.0.0" } }
     ],
     "requires": [
       {
         "id": "coc2-base",
         "type": "module",
+        "compatibility": { "minimum": "1.0.0" },
         "manifest": "https://github.com/BlackBookEditions/foundry-coc2-base/releases/latest/download/module.json"
       }
     ],
