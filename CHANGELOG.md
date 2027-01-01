@@ -1,3 +1,6 @@
+# 1.0.1
+- Fiche de rencontre : l'astérisque des caractéristiques reste affiché pour un dé bonus donné par une capacité, que le système co2 distingue désormais d'une caractéristique supérieure
+
 # 1.0.0
 - Nécessite la version 3.0.0 du système co2 et la version 1.0.0 du module COC2
 - Défenses : les immunités et vulnérabilités des créatures du Mythe (Livre de l'Archiviste) restent disponibles sur les fiches, que COC2 masque ; les résistances (÷2), absentes des livres CTH, restent masquées
